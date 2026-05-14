@@ -1,0 +1,7 @@
+model: Pop
+
+epochs: 1
+enable_scaler: false
+
+eval_args:
+ mode: uni100

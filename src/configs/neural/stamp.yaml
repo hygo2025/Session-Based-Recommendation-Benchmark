@@ -1,0 +1,12 @@
+model: STAMP
+
+embedding_size: 64
+
+loss_type: 'BPR'
+
+train_neg_sample_args:
+  distribution: 'uniform'
+  sample_num: 5
+  alpha: 1.0
+  dynamic: false
+  candidate_num: 0

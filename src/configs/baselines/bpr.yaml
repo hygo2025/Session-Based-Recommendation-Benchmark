@@ -1,0 +1,9 @@
+model: BPR
+
+embedding_size: 64
+
+learning_rate: 0.01
+
+train_neg_sample_args:
+  distribution: uniform
+  sample_num: 1
